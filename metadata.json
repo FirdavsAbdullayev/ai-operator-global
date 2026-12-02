@@ -1,0 +1,10 @@
+{
+  "name": "Remix screenshot-to-spark-9572",
+  "description": "Imported from GitHub: FirdavsAbdullayev/screenshot-to-spark-9572",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

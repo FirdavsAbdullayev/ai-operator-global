@@ -1,0 +1,19 @@
+project_id = "dnhtvbhnqcyuvtmzqbih"
+
+[functions.ai-orchestrator]
+verify_jwt = false
+
+[functions.telegram-webhook]
+verify_jwt = false
+
+[functions.website-widget]
+verify_jwt = false
+
+[functions.knowledge-ingest]
+verify_jwt = true
+
+[functions.billing-webhook]
+verify_jwt = false
+
+[functions.automation-runner]
+verify_jwt = false
